@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Results and Weekly Timetable</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 2rem; }
+        table { border-collapse: collapse; margin-bottom: 2rem; }
+        caption { font-weight: bold; text-align: left; padding-bottom: 0.5rem; }
+        th, td { border: 1px solid #888; padding: 0.5rem 0.75rem; }
+        thead, tfoot { background-color: #eaf1f8; }
+    </style>
+</head>
+<body>
+  <main>
+    <h1>Student Results and Weekly Timetable</h1>
+
+    <table>
+        <caption>Student results for HTML, CSS, and JavaScript</caption>
+        <thead>
+            <tr>
+            <th scope="col">Student</th>
+            <th scope="col">HTML</th>
+            <th scope="col">CSS</th>
+            <th scope="col">JavaScript</th>
+            <th scope="col">Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+            <th scope="row">Ada</th>
+            <td>82</td>
+            <td>71</td>
+            <td>69</td>
+            <td>222</td>
+            </tr>
+            <tr>
+            <th scope="row">Musa</th>
+            <td>75</td>
+            <td>81</td>
+            <td>74</td>
+            <td>230</td>
+            </tr>
+            <tr>
+            <th scope="row">Grace</th>
+            <td>91</td>
+            <td>88</td>
+            <td>80</td>
+            <td>259</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+            <th scope="row">Class totals</th>
+            <td>248</td>
+            <td>240</td>
+            <td>223</td>
+            <td>711</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <table>
+        <caption>Weekly class timetable for web development</caption>
+        <thead>
+            <tr>
+            <th scope="col">Day</th>
+            <th scope="col">9:00–10:00 a.m.</th>
+            <th scope="col">10:00–11:00 a.m.</th>
+            <th scope="col">11:00 a.m.–noon</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+            <th scope="row">Monday</th>
+            <td>HTML Fundamentals</td>
+            <td>CSS Basics</td>
+            <td>HTML Practice</td>
+            </tr>
+            <tr>
+            <th scope="row">Tuesday</th>
+            <td>HTML Forms</td>
+            <td>CSS Box Model</td>
+            <td>JavaScript Basics</td>
+            </tr>
+            <tr>
+            <th scope="row">Wednesday</th>
+            <td colspan="2">Web Development Lab</td>
+            <td>Code Review</td>
+            </tr>
+            <tr>
+            <th scope="row">Thursday</th>
+            <td>Semantic HTML</td>
+            <td>CSS Flexbox</td>
+            <td>JavaScript Functions</td>
+            </tr>
+            <tr>
+            <th scope="row">Friday</th>
+            <td>Accessibility</td>
+            <td>Project Workshop</td>
+            <td>Weekly Quiz</td>
+            </tr>
+        </tbody>
+    </table>
+  </main>
+</body>
+</html>
