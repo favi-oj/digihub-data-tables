@@ -1,0 +1,5 @@
+The student results are tabular because each row represents a student and each column records a subject mark or total. 
+The timetable is tabular because each row represents a day and each column represents a time period. 
+Wednesday’s lab spans two columns because it occupies two consecutive periods. 
+Website sections should be structured with semantic HTML elements such as <header>, <main>, and <footer>, then positioned with CSS Grid or Flexbox. 
+This preserves the meaning of the page structure and lets the layout adapt to different screen sizes.
