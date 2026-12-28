@@ -2,17 +2,18 @@
 
 ## Student Results and Weekly Timetable
 
-- Author: Faviodolor
-- Program: DigiHub Tech Solution
-- Assignment: HTML Data Tables
-- Submission: Revised Assignment
-- Technology: HTML5
-- Project Status: Implementation and local testing completed; revised deployment verification pending.
+- **Author:** Faviodolor
+- **Program:** DigiHub Tech Solution
+- **Assignment:** HTML Data Tables
+- **Submission:** Revised Assignment
+- **Technology:** HTML5
+- **Project Status:** Revised implementation published through
+GitHub Pages and production verification completed.
 
 ## 1. Project Links
 
-- GitHub Repository: [View Complete Project Repository]()
-- Live Website: [View Student Results and Weekly Timetable]()
+- GitHub Repository: [View Complete Project Repository](https://github.com/favi-oj/digihub-data-tables)
+- Live Website: [View Student Results and Weekly Timetable](https://favi-oj.github.io/digihub-data-tables/)
 - HTML Source Code: [index.html](index.html)
 - Written Explanations: [explanation.txt](explanation.txt)
 - Submission Evidence: [SUBMISSION-EVIDENCE.md](SUBMISSION-EVIDENCE.md)
@@ -481,6 +482,7 @@ digihub-data-tables/
 | [FINAL-VALIDATION.md](FINAL-VALIDATION.md) | HTML validation and regression testing |
 | [SUBMISSION-EVIDENCE.md](SUBMISSION-EVIDENCE.md) | Organized screenshot and submission evidence |
 | [README.md](README.md) | Main project documentation |
+| [DEPLOYMENT-REPORT.md](DEPLOYMENT-REPORT.md) | Public deployment and production verification |
 
 ## 21. Complete Screenshot Evidence
 
@@ -616,19 +618,21 @@ No additional dependencies, installation or build process is required.
 
 ## 27. Deployment
 
-The project uses GitHub Pages for static website hosting.
+The revised HTML Data Tables assignment has been published through GitHub Pages.
 
-Repository:
+**GitHub Repository:** [https://github.com/favi-oj/digihub-data-tables/]
 
-[https://github.com/favi-oj/digihub-data-tables/]
+**Live website:** [https://favi-oj.github.io/digihub-data-tables/]
 
-Live website:
+Deployment Source: Main branch, root directory
 
-[https://favi-oj.github.io/digihub-data-tables/]
+Hosting Platform: GitHub Pages
 
-The revised source code and supporting documentation will be uploaded to the existing repository.
+The revised implementation was reviewed through public repository verification, published source-code inspection, production HTML validation, accessibility testing and regression testing.
 
-Final public deployment verification will be completed after the revised files have been published.
+Detailed deployment results and supporting evidence are available in [DEPLOYMENT-REPORT.md](DEPLOYMENT-REPORT.md) .
+
+The repository provides access to the complete HTML source code, written explanations, technical documentation and supporting evidence.
 
 ## 28. Learning Resources
 
