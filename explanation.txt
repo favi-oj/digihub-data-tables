@@ -1,5 +1,393 @@
-The student results are tabular because each row represents a student and each column records a subject mark or total. 
-The timetable is tabular because each row represents a day and each column represents a time period. 
-Wednesday’s lab spans two columns because it occupies two consecutive periods. 
-Website sections should be structured with semantic HTML elements such as <header>, <main>, and <footer>, then positioned with CSS Grid or Flexbox. 
-This preserves the meaning of the page structure and lets the layout adapt to different screen sizes.
+DIGIHUB HTML DATA TABLES ASSIGNMENT
+Project: HTML Data Tables
+ Submission: Revised Assignment
+ Technology: HTML5
+ Main Document: index.html
+ Author: Faviodolor
+
+1. Project Introduction
+
+The purpose of this assignment is to demonstrate my understanding of HTML tables and their appropriate use in representing structured information.
+
+The project contains two tables: a student results table and a weekly web development timetable.
+
+Both tables demonstrate semantic HTML, meaningful captions, header associations, logical row and column structures, and accessibility practices.
+
+The revised assignment focuses on providing complete source code, detailed technical explanations and supporting evidence.
+
+2. Understanding Tabular Data
+
+Tabular data is information organized into rows and columns, where meaningful relationships exist between individual values and their corresponding headers.
+
+For example, a student’s academic mark has meaning when it is associated with the student’s name and the relevant subject.
+
+Similarly, a scheduled class has meaning when it is associated with a particular day and teaching period.
+
+HTML tables are appropriate for academic results, timetables, financial reports, inventory records and other structured datasets.
+
+3. Student Results Table
+
+The student results table presents academic marks for three students: Ada, Musa and Grace.
+
+The table contains five columns:
+- Student
+- HTML
+- CSS
+- JavaScript
+- Total
+
+Each student occupies an individual row. The subject columns contain the corresponding academic marks, while the final column contains the student’s combined score.
+
+The table also includes a footer containing the class subject totals and grand total.
+
+This structure makes it possible to compare individual student performance and review the overall class results.
+
+4. Mathematical Verification
+
+The individual student totals were calculated as follows:
+Ada:
+82 + 71 + 69 = 222
+
+Musa:
+75 + 81 + 74 = 230
+
+Grace:
+91 + 88 + 80 = 259
+
+The class subject totals were calculated as follows:
+
+HTML:
+82 + 75 + 91 = 248
+
+CSS:
+71 + 81 + 88 = 240
+
+JavaScript:
+69 + 74 + 80 = 223
+
+The grand total was calculated by adding the individual student totals:
+222 + 230 + 259 = 711
+
+The result was independently cross-checked by adding the subject totals:
+248 + 240 + 223 = 711
+
+Both methods produce the same grand total of 711.
+
+The values are manually calculated and represented using HTML. HTML tables do not automatically perform mathematical calculations.
+
+5. Weekly Timetable
+
+The weekly timetable presents a web development class schedule from Monday to Friday.
+
+It contains four logical columns:
+
+- Day
+- 9:00–10:00 a.m.
+- 10:00–11:00 a.m.
+- 11:00 a.m.–noon
+
+Each ordinary weekday row contains one day header and three scheduled teaching periods.
+
+The Wednesday Web Development Lab occupies two consecutive periods, beginning at 9:00 a.m. and ending at 11:00 a.m.
+
+The Code Review session occupies the final Wednesday period.
+
+The timetable contains five teaching days and 15 teaching hours per week.
+
+There are 14 distinct scheduled sessions because the Wednesday laboratory occupies two teaching periods.
+
+6. Explanation of HTML Table Elements
+
+6.1 Table Element
+
+The table element defines the complete table and contains its associated caption, row groups, rows, headers and data cells.
+
+It is used to represent structured information rather than general website layout.
+
+6.2 Caption Element
+
+The caption element provides a descriptive title for a table.
+
+Both tables include meaningful captions that identify their purpose.
+
+Captions also help assistive technology users identify and distinguish between tables.
+
+6.3 Thead Element
+
+The thead element groups the header rows of a table.
+
+In the student results table, it contains the student and subject headings.
+
+
+In the weekly timetable, it contains the day and teaching-period headings.
+
+6.4 Tbody Element
+
+The tbody element groups the main data rows.
+
+In the student results table, it contains the records for Ada, Musa and Grace.
+
+In the weekly timetable, it contains the five weekday records.
+
+6.5 Tfoot Element
+
+The tfoot element groups summary rows.
+
+It is used in the student results table to represent class subject totals and the grand total.
+
+The weekly timetable does not require a tfoot element because it does not contain a summary row.
+
+6.6 Tr Element
+
+The tr element defines an individual table row.
+
+Each row contains related header cells or data cells.
+
+6.7 Th Element
+
+The th element defines a table header cell.
+
+It identifies information that describes associated rows or columns.
+
+Examples include subject names, student names, weekdays and teaching periods.
+
+6.8 Td Element
+
+The td element defines an ordinary table data cell.
+
+It contains information such as academic marks, calculated totals and scheduled classes.
+
+7. Table Header Associations
+
+The scope attribute is used to identify the relationship between header cells and their associated data cells.
+
+The scope=“col” attribute identifies a column header.
+
+For example:
+
+<th scope="col">HTML</th>
+
+This associates the HTML subject heading with the corresponding marks underneath it.
+
+The scope=“row” attribute identifies a row header.
+
+For example:
+
+<th scope="row">Ada</th>
+
+This associates Ada’s name with the academic marks across her row.
+
+These attributes improve semantic clarity and help assistive technologies communicate meaningful relationships between headers and data cells.
+
+8. Understanding Colspan
+
+The colspan attribute allows a table cell to extend horizontally across multiple adjacent columns.
+
+The Wednesday laboratory session uses:
+
+<td colspan="2">Web Development Lab</td>
+
+This represents one continuous laboratory session occupying two teaching periods.
+
+The Wednesday row contains three actual HTML cells but occupies four logical columns.
+
+The correct logical column calculation is:
+
+1 day header + 2 laboratory columns + 1 Code Review column = 4 logical columns.
+
+Using colspan avoids unnecessary duplication and accurately represents the scheduling relationship.
+
+9. Understanding Rowspan
+
+The rowspan attribute allows a table cell to extend vertically across multiple adjacent rows.
+
+For example:
+
+<td rowspan="2">Project Workshop</td>
+
+This would allow one activity cell to occupy two rows.
+
+The difference between colspan and rowspan is that colspan merges columns horizontally, while rowspan merges rows vertically.
+
+Rowspan is not implemented in the current timetable because the existing schedule does not require vertically merged cells.
+
+Merged cells should represent meaningful relationships within the data rather than being introduced solely for visual presentation.
+
+10. Tabular Data Versus Website Layout
+
+HTML tables should be used when information has meaningful relationships between rows and columns.
+
+Student results and weekly timetables are appropriate examples because each data cell is associated with relevant row and column headings.
+
+Tables should not be used to position general website components such as navigation menus, headers, sidebars and footers.
+
+Using tables for general website layout can introduce misleading structural relationships, complicate responsive presentation and create accessibility difficulties.
+
+Semantic HTML elements such as header, nav, main, section and footer are more appropriate for organizing webpage content.
+
+CSS layout techniques such as Flexbox and Grid can be used for visual presentation when permitted.
+
+This assignment focuses on HTML structure rather than CSS-based presentation.
+
+11. Supporting Semantic HTML and Attributes
+
+The document uses the HTML5 doctype to identify the document type.
+
+The lang=“en” attribute identifies English as the document language.
+
+UTF-8 character encoding supports the correct representation of text and symbols.
+
+Viewport metadata supports appropriate browser scaling on different devices.
+
+The title element provides a meaningful document title.
+
+The main element identifies the primary content of the webpage.
+
+Section elements group related content, while H1 and H2 headings establish a meaningful document hierarchy.
+
+Unique id attributes identify the section headings.
+
+The aria-labelledby attribute associates each section with its corresponding heading.
+
+12. Accessibility Practices
+
+The assignment demonstrates accessibility practices through:
+
+- Meaningful document language and title.
+- Logical heading hierarchy.
+- Semantic document landmarks.
+- Descriptive table captions.
+- Native table header elements.
+- Explicit row and column header associations.
+- Appropriate use of merged cells.
+- Logical reading order.
+- Keyboard accessibility.
+- Browser zoom and viewport testing.
+
+Native HTML semantics are preferred over unnecessary ARIA roles.
+
+Ordinary table cells are not added to the keyboard tab order because they are static data rather than interactive controls.
+
+13. Accessibility Testing Results
+
+Accessibility testing was performed using Chrome DevTools, Windows Narrator, keyboard navigation, viewport testing and Lighthouse.
+
+Recorded results:
+
+- Desktop Lighthouse accessibility score: 100/100.
+- Mobile Lighthouse accessibility score: 100/100.
+- Screen-reader tests: 10 out of 10 passed.
+- DevTools accessibility checks: 8 out of 8 completed successfully.
+- Keyboard accessibility checks: 7 out of 7 passed.
+- Viewport and zoom tests: 8 out of 8 passed.
+- Regression tests: 10 out of 10 passed.
+
+No accessibility defects were recorded within the scope of these tests.
+
+Detailed testing information is available in ACCESSIBILITY-AUDIT.md and the accompanying screenshot evidence.
+
+Automated accessibility scores do not establish complete WCAG conformance.
+
+14. HTML-Only Compliance
+
+The assignment uses HTML to define the document structure, content and semantic table relationships.
+
+CSS and JavaScript are not required to represent the student results or weekly timetable.
+
+The project prioritizes meaningful HTML elements and browser-native presentation.
+
+Any temporary DevTools diagnostic commands used during testing are not included in the submitted HTML source code.
+
+15. Challenges and Solutions
+
+One challenge was representing the extended Wednesday laboratory session without creating an additional table column.
+
+This was resolved by using colspan=“2” and verifying that the row still occupied four logical columns.
+
+Another challenge was ensuring the accuracy of the student and class totals.
+
+This was resolved by manually calculating each total and cross-checking the grand total using two independent calculation methods.
+
+Accessibility was addressed through meaningful captions, semantic header cells, scope attributes and manual and automated testing.
+
+The revised submission also improves the organization of the source code, written explanations and supporting evidence.
+
+16. Learning Reflection
+
+Through this assignment, I learned that HTML tables are designed to communicate meaningful relationships between structured data rather than simply arrange information visually.
+
+I developed a better understanding of table elements, row groups, header associations and the difference between colspan and rowspan.
+
+I also learned the importance of verifying mathematical calculations, maintaining consistent logical columns and considering accessibility during development.
+
+The resubmission helped me understand that a complete technical assignment should include actual source code, clear explanations and appropriate testing evidence, rather than relying only on the appearance of the completed webpage.
+
+17. Learning Resources
+
+MDN Web Docs — HTML Table Element:
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/table
+
+W3C Web Accessibility Initiative — Tables Tutorial:
+
+https://www.w3.org/WAI/tutorials/tables/
+
+WHATWG HTML Living Standard — Tables:
+
+https://html.spec.whatwg.org/multipage/tables.html
+
+W3C Web Content Accessibility Guidelines 2.2:
+
+https://www.w3.org/TR/WCAG22/
+
+18. Conclusion
+
+This assignment demonstrates the appropriate use of semantic HTML tables for academic results and scheduling information.
+
+The student results table contains accurate mathematical calculations and meaningful summary information.
+
+The weekly timetable demonstrates consistent logical columns and appropriate use of colspan.
+Both tables include meaningful captions, semantic header cells and accessible row and column associations.
+
+The revised project includes detailed explanations and supporting evidence to demonstrate my understanding of HTML table structure, accessibility and appropriate representation of tabular data.
+
+19. HTML Validation and Quality Assurance
+
+The complete revised index.html document was submitted to the FreeFormatter HTML Validator to assess its HTML syntax and structural correctness.
+
+Validation date: 2026-12-27
+Final errors: 0
+Final warnings: 0
+Regression tests passed: 14 out of 14.
+
+The validation process complements the mathematical verification, semantic table review and accessibility testing completed during development.
+
+Detailed validation findings and regression testing results are documented in FINAL-VALIDATION.md.
+
+The final validation screenshot is stored in the screenshots directory.
+
+FreeFormatter was used as an alternative validation tool. Its results are not represented as W3C Nu HTML Checker results.
+
+20. Submission Evidence and Documentation
+
+The revised assignment includes the complete HTML source code, detailed technical explanations and supporting evidence to demonstrate the implementation of the student results table and weekly timetable.
+
+Browser screenshots demonstrate the appearance and organization of both tables.
+
+Source-code screenshots demonstrate semantic table elements, row and column header associations, the student results summary and the merged Wednesday laboratory cell.
+
+Accessibility evidence supports the documented manual and automated accessibility testing.
+
+HTML validation evidence records the results obtained using the FreeFormatter HTML Validator.
+
+The supporting project documentation includes:
+
+- index.html — Complete HTML source code.
+- explanation.txt — Detailed technical explanations.
+- ACCESSIBILITY-AUDIT.md — Accessibility testing and review.
+- FINAL-VALIDATION.md — HTML validation and regression testing.
+- SUBMISSION-EVIDENCE.md — Organized evidence index.
+- screenshots/ — Browser, source-code, accessibility and validation evidence.
+- README.md — Main project documentation, implementation overview, mathematical verification, accessibility results, validation results, grading criteria traceability and organized submission evidence.
+
+These materials address the instructor’s feedback by providing the actual implementation, written explanations and supporting technical evidence rather than relying solely on screenshots.
